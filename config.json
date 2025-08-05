@@ -1,0 +1,27 @@
+{
+  "project": {
+    "name": "test-5fb15da9",
+    "description": "Automated test deployment",
+    "domain": "test-5fb15da9.ljsft.xyz"
+  },
+  "aws": {
+    "region": "us-east-1",
+    "profile": "default"
+  },
+  "environments": ["dev", "hml", "prd"],
+  "infrastructure": {
+    "instance_types": {
+      "dev": "t4g.micro",
+      "hml": "t4g.micro", 
+      "prd": "t4g.small"
+    },
+    "vpc_id": "vpc-081a784bf92c2a416"
+  },
+  "deployment": {
+    "branches": {
+      "production": "prd",
+      "staging": "hml", 
+      "development": "dev"
+    }
+  }
+}
